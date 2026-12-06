@@ -345,7 +345,7 @@ import sys, subprocess, time, urllib.request
 subprocess.run("pkill -f 'streamlit'", shell=True)
 time.sleep(1)
 
-log_file = open("st.log", "w")
+st.log
 proc = subprocess.Popen(
     [
         sys.executable, "-m", "streamlit", "run", "/content/app.py",
