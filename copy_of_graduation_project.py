@@ -797,5 +797,4 @@ output.serve_kernel_port_as_window(8501)
 from google.colab import output
 print(output.eval_js("google.colab.kernel.proxyPort(8501)"))
 
-!pkill -f streamlit || true
-!streamlit run /content/app.py --server.port 8501 --server.address 0.0.0.0 --server.headless true --server.enableCORS false --server.enableXsrfProtection false
+
