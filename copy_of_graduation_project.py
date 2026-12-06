@@ -7,8 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1W6wFZQxQXpWNH6A5aLESPgjb7a7niuPT
 """
 
-pip install "opentelemetry-api>=1.39,<=1.42.1" "opentelemetry-sdk>=1.39,<=1.42.1" "oauthlib<4,>=3.2.0"
-
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile /content/app.py
 # import re
