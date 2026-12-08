@@ -1,0 +1,7 @@
+streamlit
+pypdf
+transformers
+torch
+accelerate
+requests
+Pillow
