@@ -3,5 +3,7 @@ pypdf
 transformers
 torch
 accelerate
+sentence-transformers
+faiss-cpu
 requests
 Pillow
